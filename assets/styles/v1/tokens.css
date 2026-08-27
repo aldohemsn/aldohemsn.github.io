@@ -1,0 +1,15 @@
+/*
+ * Optional shared design tokens.
+ * This file declares variables only and intentionally styles no HTML elements.
+ */
+:root {
+  --aldo-font-ui: "Inter", "PingFang SC", "Microsoft YaHei UI", "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif;
+  --aldo-font-reading: "Noto Serif SC", "Songti SC", STSong, Georgia, serif;
+  --aldo-color-ink: #17352d;
+  --aldo-color-muted: #62716b;
+  --aldo-color-surface: #f5f8f5;
+  --aldo-color-line: #d7e1da;
+  --aldo-color-accent: #1f765e;
+  --aldo-radius-control: 0.875rem;
+  --aldo-radius-panel: 1.5rem;
+}
